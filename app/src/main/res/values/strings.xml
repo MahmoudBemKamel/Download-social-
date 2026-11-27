@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">بن كامل ستوديو</string>
+    <string name="nav_download">التحميل</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_logo_studio">استوديو الشعار</string>
+    <string name="hero_subtitle">حفظ وتحرير الفيديوهات بلمسة فنية</string>
+    <string name="brand_name_arabic">بن كامل</string>
+    <string name="brand_name_latin">BIN KAMEL</string>
+    <string name="cd_brand_emblem">شعار بن كامل</string>
+    <string name="cd_studio_banner">خلفية استوديو بن كامل</string>
+    <string name="cd_paste_link">لصق الرابط</string>
+    <string name="cd_clear_link">مسح الرابط</string>
+    <string name="cd_play_video">تشغيل الفيديو</string>
+    <string name="cd_edit_video">تحرير الفيديو</string>
+    <string name="cd_share_video">مشاركة الفيديو</string>
+    <string name="cd_save_gallery">حفظ في الاستوديو</string>
+    <string name="cd_delete_video">حذف الفيديو</string>
+    <string name="cd_back">رجوع</string>
+</resources>

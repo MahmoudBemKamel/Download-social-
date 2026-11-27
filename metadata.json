@@ -1,0 +1,6 @@
+{
+  "name": "بن كامل ستوديو",
+  "description": "تطبيق احترافي لحفظ وتحرير الفيديوهات مع تصميم ودمج شعار بن كامل تلقائياً",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
